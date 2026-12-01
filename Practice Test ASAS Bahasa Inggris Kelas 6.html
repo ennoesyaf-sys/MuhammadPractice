@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Practice Test Bahasa Inggris Kelas 6</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Source+Serif+4:wght@400;600&display=swap">
+<style>
+:root{--bg:#f4f7fb;--card:#fff;--ink:#1c2733;--mut:#5b6b7c;--line:#d9e2ec;--acc:#2563eb;--accbg:#e4edff;--ok:#15803d;--okbg:#e6f6ec;--no:#b42318;--nobg:#fdeceb;--sel:#fff3cf;--selb:#e0a100}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1720;--card:#17212c;--ink:#e8eef4;--mut:#9fb0c1;--line:#293746;--acc:#7aa7ff;--accbg:#1b2a47;--ok:#4ade80;--okbg:#14301f;--no:#f87171;--nobg:#381a19;--sel:#3a3112;--selb:#f0c040}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Nunito,system-ui,sans-serif;padding:0 16px 80px}
+.wrap{max-width:780px;margin:0 auto}
+h1{font-size:28px;line-height:1.15;margin:26px 0 6px;font-weight:800}
+.sub{color:var(--mut);margin:0 0 18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:14px}
+label{display:block;font-weight:700;margin:12px 0 4px}
+input[type=text]{width:100%;font:inherit;padding:12px 14px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+input[type=text]:focus{outline:none;border-color:var(--acc)}
+.btn{font:700 18px Nunito,sans-serif;background:var(--acc);color:#fff;border:0;border-radius:12px;padding:13px 26px;cursor:pointer}
+:root:not([x]) .btn{color:#fff}
+@media (prefers-color-scheme:dark){.btn{color:#0f1720}}
+.btn.alt{background:var(--accbg);color:var(--acc)}
+.btn:disabled{opacity:.45;cursor:default}
+.err{color:var(--no);font-weight:700;margin-top:8px;min-height:1.4em}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0 8px;border-bottom:1px solid var(--line);margin-bottom:14px}
+.bar .row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-weight:700}
+.prog{height:8px;background:var(--line);border-radius:9px;margin-top:6px;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--acc);transition:width .25s}
+.sec{font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:800;color:var(--acc);margin:22px 0 8px}
+.intro{margin:0 0 8px;font-weight:700}
+.text{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--acc);border-radius:12px;padding:16px 20px;margin-bottom:12px;font:19px/1.65 'Source Serif 4',Georgia,serif}
+.text h3{margin:0 0 8px;text-align:center;font:800 18px Nunito,sans-serif}
+.text p{margin:0 0 8px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.qn{font-weight:800;color:var(--acc);font-size:14px}
+.stem{font-weight:700;margin:2px 0 10px;white-space:pre-line}
+.opts{display:grid;gap:8px}
+.opt{display:grid;grid-template-columns:30px 1fr;gap:6px;text-align:left;width:100%;font:inherit;border:2px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;padding:10px 12px;cursor:pointer}
+.opt b{color:var(--mut)}
+.opt:hover{border-color:var(--acc)}
+.opt.on{background:var(--sel);border-color:var(--selb)}
+.opt:focus-visible,.btn:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.final{text-align:center;margin:22px 0}
+.score{font-size:54px;font-weight:800;line-height:1;color:var(--acc)}
+.who{color:var(--mut);margin:4px 0 12px}
+.res{border-radius:12px;padding:12px 16px;margin-bottom:10px;border:1px solid var(--line);background:var(--card)}
+.res.ok{border-left:6px solid var(--ok)}.res.no{border-left:6px solid var(--no)}
+.res .h{font-weight:800}
+.res.ok .h{color:var(--ok)}.res.no .h{color:var(--no)}
+.res .st{white-space:pre-line;font-weight:700;margin:4px 0}
+.res .ans{margin:4px 0}
+.res .why{background:var(--accbg);border-radius:8px;padding:8px 12px;margin-top:6px;font-size:16px}
+.tog{display:flex;gap:8px;justify-content:center;margin:10px 0 16px;flex-wrap:wrap}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){.prog i{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<section id="start">
+ <h1>Practice Test Bahasa Inggris Kelas 6</h1>
+ <p class="sub">30 soal pilihan ganda. Pilih satu jawaban untuk setiap soal. Skor dan pembahasan muncul setelah kamu menekan Kirim Jawaban.</p>
+ <div class="card">
+  <label for="nm">Nama</label><input id="nm" type="text" autocomplete="off" maxlength="60">
+  <label for="kl">Kelas</label><input id="kl" type="text" autocomplete="off" maxlength="20" placeholder="contoh: 6A">
+  <div class="err" id="er"></div>
+  <button class="btn" id="go" type="button">Mulai</button>
+ </div>
+</section>
+<section id="test" hidden>
+ <div class="bar"><div class="row"><span id="who"></span><span id="cnt">Terjawab 0/30</span></div><div class="prog"><i id="pg"></i></div></div>
+ <div id="body"></div>
+ <div class="final"><div class="err" id="er2"></div><button class="btn" id="send" type="button">Kirim Jawaban</button></div>
+</section>
+<section id="result" hidden>
+ <div class="final card"><div class="score" id="sc"></div><div id="sc2" style="font-weight:800;margin-top:6px"></div><div class="who" id="rw"></div>
+  <div class="tog"><button class="btn alt" id="all" type="button">Semua soal</button><button class="btn alt" id="wr" type="button">Hanya yang salah</button><button class="btn" id="again" type="button">Kerjakan lagi</button></div></div>
+ <div id="rev"></div>
+</section>
+</div>
+<script>
+var D={"items": [{"g": "t1", "s": "How did Dina go to Bogor?", "o": ["By bus.", "By car.", "By train.", "By motorcycle."], "a": 2, "e": "Kalimat kedua: “She went there by train with her father.”"}, {"g": "t1", "s": "Who went with Dina to her grandmother’s house?", "o": ["Her father.", "Her cousin.", "Her mother.", "Her best friend."], "a": 0, "e": "“…by train with her father.” Ayahnya yang menemani."}, {"g": "t1", "s": "What did Dina do after lunch?", "o": ["She went to the market with her father.", "She played with her cousins in the garden.", "She cooked fried rice with her grandmother.", "She helped her grandmother water the flowers."], "a": 3, "e": "“After lunch, Dina helped her grandmother water the flowers…” Memasak dilakukan neneknya sebelum makan siang."}, {"g": "t1", "s": "“They arrived at ten o’clock.” The word “arrived” means ….", "o": ["left the place", "reached the place", "cleaned the place", "looked for the place"], "a": 1, "e": "Arrived = tiba atau sampai di suatu tempat."}, {"g": "t1", "s": "How did Dina feel in the evening?", "o": ["Tired but happy.", "Hungry and bored.", "Afraid and sleepy.", "Very sad and angry."], "a": 0, "e": "Kalimat terakhir: “Dina was tired, but she was very happy.”"}, {"g": "t2", "s": "What is the text about?", "o": ["How to cook bean soup.", "Where to buy a small pot.", "Why beans are good for health.", "How to plant a bean seed at home."], "a": 3, "e": "Judul dan langkah-langkahnya menjelaskan cara menanam biji kacang."}, {"g": "t2", "s": "What do we do after making a small hole in the soil?", "o": ["Fill the pot with soil.", "Put the seed in the hole.", "Put the pot in a sunny place.", "Pour a lot of water on the soil."], "a": 1, "e": "Urutan: fill the pot, make a hole, put the seed (Third), pour water, put the pot in a sunny place."}, {"g": "t2", "s": "Where should we put the pot at the end?", "o": ["Under the bed.", "In a dark room.", "In a sunny place.", "Next to the fridge."], "a": 2, "e": "“Finally, put the pot in a sunny place.”"}, {"g": "t2", "s": "The word “Finally” in the text shows ….", "o": ["a place", "a reason", "the first step", "the last step of planting"], "a": 3, "e": "Finally = akhirnya, penanda langkah terakhir."}, {"g": "t3", "s": "How old is Salsa?", "o": ["10 years old.", "11 years old.", "12 years old.", "13 years old."], "a": 2, "e": "“She is twelve years old.”"}, {"g": "t3", "s": "What does Salsa look like?", "o": ["She is fat and has long red hair.", "She is short and has short brown hair.", "She has long black hair and brown eyes.", "She has short curly hair and blue eyes."], "a": 2, "e": "“She has long black hair and brown eyes. She is tall and thin.”"}, {"g": "t3", "s": "What can Salsa do well?", "o": ["Play football well.", "Draw pretty animals.", "Cook delicious food.", "Sing beautiful songs."], "a": 1, "e": "“…she can draw beautiful animals.”"}, {"g": "t3", "s": "Which sentence shows that Salsa is kind?", "o": ["She likes drawing.", "She is tall and thin.", "Her favourite animal is a rabbit.", "She always shares her snacks with me."], "a": 3, "e": "Berbagi makanan menunjukkan sifat baik hati."}, {"g": "t4", "s": "When is the school library closed?", "o": ["Every afternoon.", "On Wednesday only.", "On Monday and Friday.", "On Saturday and Sunday."], "a": 3, "e": "“Closed: Saturday and Sunday.”"}, {"g": "t4", "s": "How long can students keep a book?", "o": ["One day.", "Two days.", "One week.", "Two weeks."], "a": 2, "e": "Aturan: “Return books after one week.”"}, {"g": "t4", "s": "What should students do in the library?", "o": ["Keep quiet.", "Eat snacks.", "Play games.", "Talk loudly."], "a": 0, "e": "Aturan pertama: “Keep quiet.”"}, {"g": null, "s": "What is the opposite of “early”?", "o": ["fast", "soon", "late", "quick"], "a": 2, "e": "Lawan kata early (awal) adalah late (terlambat)."}, {"g": null, "s": "You can borrow books in this place. It is a ….", "o": ["library", "stadium", "hospital", "pharmacy"], "a": 0, "e": "Tempat meminjam buku adalah library (perpustakaan)."}, {"g": null, "s": "My father works in a hospital. He helps sick people. He is a ….", "o": ["driver", "doctor", "farmer", "teacher"], "a": 1, "e": "Bekerja di rumah sakit dan menolong orang sakit: doctor."}, {"g": null, "s": "We use a ___ to cut paper.", "o": ["glue", "ruler", "eraser", "pair of scissors"], "a": 3, "e": "Alat untuk memotong kertas adalah scissors (gunting)."}, {"g": null, "s": "A: What time do you get up on Sunday?\nB: ….", "o": ["I get up at six.", "I get up very early.", "Yes, I get up early.", "I usually get up late."], "a": 0, "e": "Pertanyaan “What time” dijawab dengan jam: six."}, {"g": null, "s": "A: Did you watch the football match last night?\nB: ….", "o": ["Yes, I did. I didn’t.", "No, I didn’t. I studied.", "No, I don’t. I study for the test.", "Yes, I do. I studied for the test."], "a": 1, "e": "Pertanyaan memakai Did, jawabannya No, I didn’t. Lalu kegiatan lampau: studied."}, {"g": null, "s": "A: Can I borrow your pencil?\nB: ….", "o": ["Yes, I borrow it.", "No, it is a pencil.", "Sure. Here you are.", "Sure. You are welcome."], "a": 2, "e": "Meminta izin meminjam dijawab Sure. Here you are. (Silakan.)"}, {"g": null, "s": "My sister ___ breakfast at 6.30 every morning.", "o": ["eat", "eats", "eaten", "eating"], "a": 1, "e": "Every morning = kebiasaan (simple present). Subjek my sister (she) + verb-s: eats."}, {"g": null, "s": "Last holiday, my family ___ to Bali.", "o": ["go", "goes", "gone", "went"], "a": 3, "e": "Last holiday = lampau. go → went."}, {"g": null, "s": "Sinta’s bag is red. The red bag is ….", "o": ["her", "she", "hers", "herself"], "a": 2, "e": "Possessive pronoun pengganti “Sinta’s bag” adalah hers."}, {"g": null, "s": "The ball is ___ the box. I cannot see it.", "o": ["in", "at", "on", "to"], "a": 0, "e": "Tidak terlihat berarti berada di dalam kotak: in."}, {"g": null, "s": "My little brother is five. He ___ ride a bicycle yet.", "o": ["can", "must", "will", "cannot"], "a": 3, "e": "Anak lima tahun belum bisa naik sepeda. Cannot (belum bisa)."}, {"g": null, "s": "Arrange the words into a good sentence.\nalways / She / teeth / brushes / her / before bed", "o": ["She always her teeth brushes before bed.", "She always brushes her teeth before bed.", "She brushes always her teeth before bed.", "She brushes her always teeth before bed."], "a": 1, "e": "Urutan: Subject + adverb of frequency + verb + object. She always brushes her teeth before bed."}, {"g": null, "s": "Arrange the words into a good question.\ndid / you / What / yesterday / do", "o": ["What did you do yesterday?", "Did what you do yesterday?", "What do you did yesterday?", "What you did do yesterday?"], "a": 0, "e": "Pola pertanyaan lampau: Question word + did + subject + verb 1."}], "groups": {"t1": {"t": "Dina’s Last Sunday", "p": ["Last Sunday, Dina visited her grandmother in Bogor. She went there by train with her father. They arrived at ten o’clock. Her grandmother cooked fried rice and vegetable soup for lunch. After lunch, Dina helped her grandmother water the flowers in the garden. In the evening, they went home. Dina was tired, but she was very happy."]}, "t2": {"t": "How to Plant a Bean Seed", "p": ["You need a small pot, soil, a bean seed, and water.", "First, fill the pot with soil. Second, make a small hole in the soil with your finger. Third, put the seed in the hole and cover it with soil. Then, pour a little water on it. Finally, put the pot in a sunny place. Water the seed every day."]}, "t3": {"t": "My Best Friend, Salsa", "p": ["Salsa is my best friend. She is twelve years old. She has long black hair and brown eyes. She is tall and thin. Salsa is a kind girl. She always shares her snacks with me. She likes drawing, and she can draw beautiful animals. Her favourite animal is a rabbit."]}, "t4": {"t": "School Library", "p": ["Open: Monday to Friday, 07.30–14.00", "Closed: Saturday and Sunday", "Rules: Keep quiet. Return books after one week. Do not eat or drink inside."]}}, "secs": [{"g": "t1", "q": [0, 1, 2, 3, 4]}, {"g": "t2", "q": [5, 6, 7, 8]}, {"g": "t3", "q": [9, 10, 11, 12]}, {"g": "t4", "q": [13, 14, 15]}, {"g": null, "l": "Vocabulary", "q": [16]}, {"g": null, "l": "Vocabulary", "q": [17]}, {"g": null, "l": "Vocabulary", "q": [18]}, {"g": null, "l": "Vocabulary", "q": [19]}, {"g": null, "l": "Dialogues", "q": [20]}, {"g": null, "l": "Dialogues", "q": [21]}, {"g": null, "l": "Dialogues", "q": [22]}, {"g": null, "l": "Grammar", "q": [23]}, {"g": null, "l": "Grammar", "q": [24]}, {"g": null, "l": "Grammar", "q": [25]}, {"g": null, "l": "Grammar", "q": [26]}, {"g": null, "l": "Grammar", "q": [27]}, {"g": null, "l": "Arranging Words", "q": [28]}, {"g": null, "l": "Arranging Words", "q": [29]}]};
+var L='ABCD',ans=[],name='',kls='';
+function $(i){return document.getElementById(i)}
+function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e}
+function tx(t){var d=document.createElement('div');d.textContent=t;return d.innerHTML}
+function build(){
+ var b=$('body');b.innerHTML='';
+ D.secs.forEach(function(s){
+  var first=s.q[0]+1,last=s.q[s.q.length-1]+1;
+  if(s.g){var g=D.groups[s.g];
+   b.appendChild(el('div','sec',tx(g.t)));
+   b.appendChild(el('p','intro','Read the text to answer questions '+first+'–'+last+'.'));
+   b.appendChild(el('div','text','<h3>'+tx(g.t)+'</h3>'+g.p.map(function(p){return '<p>'+tx(p)+'</p>'}).join('')));
+  }else{b.appendChild(el('div','sec',s.l))}
+  s.q.forEach(function(i){b.appendChild(card(i))});
+ });
+}
+function card(i){
+ var it=D.items[i],q=el('div','q'),os=el('div','opts');
+ q.appendChild(el('div','qn','Soal '+(i+1)));var st=el('div','stem');st.textContent=it.s;q.appendChild(st);
+ it.o.forEach(function(t,k){var bt=el('button','opt','<b>'+L[k]+'.</b><span></span>');bt.type='button';bt.lastChild.textContent=t;
+  bt.onclick=function(){ans[i]=k;Array.prototype.forEach.call(os.children,function(x,j){x.classList.toggle('on',j===k)});upd()};
+  if(ans[i]===k)bt.classList.add('on');os.appendChild(bt)});
+ q.appendChild(os);return q}
+function upd(){var n=ans.filter(function(x){return x!=null}).length;$('cnt').textContent='Terjawab '+n+'/30';$('pg').style.width=(n/30*100)+'%'}
+$('go').onclick=function(){var n=$('nm').value.trim(),k=$('kl').value.trim();
+ if(!n||!k){$('er').textContent='Isi nama dan kelas dulu ya.';return}
+ name=n;kls=k;ans=[];$('who').textContent=name+' · Kelas '+kls;$('start').hidden=true;$('test').hidden=false;$('result').hidden=true;$('er2').textContent='';build();upd();window.scrollTo(0,0)};
+$('send').onclick=function(){var left=[];for(var i=0;i<30;i++)if(ans[i]==null)left.push(i+1);
+ if(left.length&&!$('send').dataset.ok){$('er2').textContent='Soal nomor '+left.join(', ')+' belum dijawab. Tekan Kirim Jawaban sekali lagi jika ingin tetap mengirim.';$('send').dataset.ok='1';return}
+ delete $('send').dataset.ok;finish()};
+function finish(){var s=0;D.items.forEach(function(it,i){if(ans[i]===it.a)s++});
+ $('sc').textContent=s+'/30';$('sc2').textContent='Nilai: '+Math.round(s/30*100);$('rw').textContent=name+' · Kelas '+kls;
+ var r=$('rev');r.innerHTML='';
+ D.items.forEach(function(it,i){var ok=ans[i]===it.a,d=el('div','res '+(ok?'ok':'no'));d.dataset.ok=ok?'1':'0';
+  var mine=ans[i]==null?'(tidak dijawab)':L[ans[i]]+'. '+it.o[ans[i]];
+  d.innerHTML='<div class="h">Soal '+(i+1)+': '+(ok?'Benar':'Salah')+'</div><div class="st">'+tx(it.s)+'</div>'+
+   '<div class="ans">Jawabanmu: '+tx(mine)+'</div>'+(ok?'':'<div class="ans">Jawaban benar: <b>'+L[it.a]+'. '+tx(it.o[it.a])+'</b></div>')+'<div class="why">'+tx(it.e)+'</div>';
+  r.appendChild(d)});
+ $('test').hidden=true;$('result').hidden=false;window.scrollTo(0,0)}
+function filt(w){Array.prototype.forEach.call($('rev').children,function(d){d.hidden=w&&d.dataset.ok==='1'})}
+$('all').onclick=function(){filt(false)};$('wr').onclick=function(){filt(true)};
+$('again').onclick=function(){ans=[];$('start').hidden=false;$('result').hidden=true;$('er').textContent='';window.scrollTo(0,0)};
+</script>
+</body>
+</html>
